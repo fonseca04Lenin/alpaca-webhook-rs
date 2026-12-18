@@ -1,5 +1,8 @@
 # Alpaca Webhook Receiver (Rust)
 
+Charting tools like TradingView can send a message the moment a trading signal fires, but brokers like Alpaca cannot receive those messages directly. This small program sits in the middle: it listens for the message, checks that it looks right, and places the order with the broker. I wrote it in Rust to learn the language and to practice being careful in code that handles money. It has a practice mode that uses pretend money.
+
+
 A lightweight, high-performance webhook receiver built in Rust that bridges TradingView strategy alerts (or similar signal providers) to the Alpaca Markets trading API. This project was created to learn Rust while building a reliable, production-ready automated trading solution.
 
 ## What is This and Why Do I Need It?
